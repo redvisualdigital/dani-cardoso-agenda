@@ -16,11 +16,11 @@ window.CLIENTE = {
   "appId": "1:213652969975:web:eb776f1c4b2fe8f47eb6f2"
  },
  "tema": {
-  "bg": "#FBF6F8",
-  "ink": "#2A1E3A",
-  "muted": "#6F6380",
-  "line": "#E8DDE9",
-  "accent": "#5E4FB0",
-  "accentSoft": "#EEEAFA"
+  "bg": "#FBF6F5",
+  "ink": "#2B1524",
+  "muted": "#6B5563",
+  "line": "#E7DADB",
+  "accent": "#35142B",
+  "accentSoft": "#F6E6E5"
  }
 };

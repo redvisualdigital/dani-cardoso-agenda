@@ -19,10 +19,10 @@
 <title>Agenda</title>
 <meta name="color-scheme" content="light only">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rosarivo&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&family=Instrument+Sans:wght@400;500;600;700&display=swap">
 <style>
 /* Layout: app de uma coluna, pensado pro celular; abas fixas embaixo, conteúdo rola acima.
-   Identidade Dani Cardoso (26/12/2026): lilás de esmalte, rosado de unha natural e Rosarivo; o símbolo é a unha amendoada.
+   Identidade Dani Cardoso (26/12/2026): vinho, rosé e Bodoni; o símbolo é o monograma DC.
    Sempre claro, mesmo com o celular no modo noturno. */
 :root{
   color-scheme:light only;
@@ -32,10 +32,10 @@
   --gold-text:linear-gradient(var(--accent),var(--accent));
   --ok:#3F7A4E; --ok-soft:#E4F0E2; --warn:#A35E12; --warn-soft:#FBEBD3; --bad:#A83A2E; --bad-soft:#F6E1DC;
   --info:#5A6E8C; --info-soft:#E8ECF2;
-  --f-display:"Rosarivo", Georgia, serif;
-  --f-body:"Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --f-num:"Figtree", system-ui, -apple-system, sans-serif;
-  --r:14px;
+  --f-display:"Bodoni Moda", Didot, Georgia, serif;
+  --f-body:"Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --f-num:"Instrument Sans", system-ui, -apple-system, sans-serif;
+  --r:3px;
 }
 html,body{height:100%;font-synthesis:none}
 body{background:var(--bg) radial-gradient(120% 60% at 50% 0%,#FFFFFF 0%,transparent 70%) no-repeat;color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.45}
@@ -86,8 +86,8 @@ button:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible
 .chip[aria-pressed="true"]{background:var(--gold);color:#fff;border-color:var(--accent)}
 .sw{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}
 .list{display:flex;flex-direction:column;gap:8px}
-.appt.bloq{background:repeating-linear-gradient(135deg,var(--surface) 0 10px,rgba(94,79,176,.07) 10px 20px);border-style:dashed}
-.cal .ev.bloq{background:#E9E5EF;color:#665C73;border-left-color:#9C92A8}
+.appt.bloq{background:repeating-linear-gradient(135deg,var(--surface) 0 10px,rgba(163,77,102,.08) 10px 20px);border-style:dashed}
+.cal .ev.bloq{background:#EFE6E9;color:#6B5563;border-left-color:#A08C97}
 .achou{display:grid;gap:6px;margin:-4px 0 4px}
 .achou .line{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
 .aviso{background:#fbf1dc;border:1px solid #e7c98a;border-radius:10px;padding:8px 10px;font-size:.92em}
@@ -138,7 +138,7 @@ label.f{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:60
 .due{display:grid;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px}
 .due.late{border-color:var(--warn)}
 .tag{font-size:12px;color:var(--muted)}
-.modal-bg{position:fixed;inset:0;background:rgba(42,30,58,.45);display:flex;align-items:flex-end;justify-content:center;z-index:50}
+.modal-bg{position:fixed;inset:0;background:rgba(43,21,36,.5);display:flex;align-items:flex-end;justify-content:center;z-index:50}
 .modal{background:var(--surface);color:var(--ink);width:100%;max-width:560px;max-height:92%;overflow:auto;border-radius:18px 18px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom,0px))}
 @media (min-width:640px){.modal-bg{align-items:center}.modal{border-radius:18px}}
 .modal h3{font-family:var(--f-display);font-weight:600;font-size:20px;letter-spacing:.03em;margin:0 0 12px;text-wrap:balance;color:var(--accent)}
@@ -155,7 +155,7 @@ label.f{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:60
 .func .fhead small{display:block;font-size:12px;color:var(--muted);font-weight:400;margin-top:2px}
 .func .fbody{display:grid;gap:10px;padding:0 14px 14px;border-top:1px solid var(--line);padding-top:12px}
 .func.on{border-color:var(--line)}
-input.sw{appearance:none;-webkit-appearance:none;width:46px;height:28px;border-radius:14px;background:#D6CFDE;position:relative;flex:none;cursor:pointer;transition:background .2s;margin:0}
+input.sw{appearance:none;-webkit-appearance:none;width:46px;height:28px;border-radius:14px;background:#DACBD1;position:relative;flex:none;cursor:pointer;transition:background .2s;margin:0}
 input.sw::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2);transition:transform .2s}
 input.sw:checked{background:var(--accent)}
 input.sw:checked::after{transform:translateX(18px)}
@@ -193,19 +193,19 @@ body.tem-reserva .wrap{padding-bottom:360px}
 body.sem-login nav.tabs,body.sem-login #reservaRoot{display:none}
 
 /* calendário do mês: cada dia mostra os horários em miniatura, como no app Calendário do iPhone */
-.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-bottom:14px;box-shadow:0 1px 0 #fff inset,0 6px 18px rgba(70,50,110,.07)}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-bottom:14px;box-shadow:0 1px 0 #fff inset,0 6px 18px rgba(53,20,43,.06)}
 .cal .dw{font:600 10.5px var(--f-body);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:center;padding:7px 0 6px;border-bottom:1px solid var(--line);background:var(--accent-soft)}
 .cal .cell{all:unset;box-sizing:border-box;min-height:84px;min-width:0;padding:3px 2px 4px;border-top:1px solid var(--line);border-left:1px solid var(--line);display:flex;flex-direction:column;gap:2px;cursor:pointer;overflow:hidden}
 .cal .cell:nth-child(7n+1){border-left:0}
 .cal .cell:nth-child(-n+14){border-top:0}
 .cal .cell:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 .cal .n{align-self:center;font:600 12.5px var(--f-body);width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--ink);font-variant-numeric:tabular-nums;flex:none}
-.cal .cell.fora .n{color:#B9AFC4}
+.cal .cell.fora .n{color:#BBA9B3}
 .cal .cell.fora .ev{opacity:.45}
 .cal .cell.hoje .n{background:var(--gold);color:#fff}
 .cal .cell.sel{background:var(--accent-soft)}
 .cal .cell.sel:not(.hoje) .n{border:1.5px solid var(--accent)}
-.cal .ev{display:block;font:600 9.5px/1.25 var(--f-body);white-space:nowrap;overflow:hidden;text-overflow:clip;border-radius:3px;padding:1px 2px 1px 3px;border-left:2px solid var(--c,var(--accent));background:color-mix(in srgb,var(--c,#5E4FB0) 15%,transparent);color:var(--ink)}
+.cal .ev{display:block;font:600 9.5px/1.25 var(--f-body);white-space:nowrap;overflow:hidden;text-overflow:clip;border-radius:3px;padding:1px 2px 1px 3px;border-left:2px solid var(--c,var(--accent));background:color-mix(in srgb,var(--c,#35142B) 15%,transparent);color:var(--ink)}
 .cal .ev.ok{opacity:.55}
 .cal .ev.conf{font-weight:700}
 .cal .ev s{text-decoration:none;color:var(--muted);font-weight:500;display:none}
@@ -226,13 +226,45 @@ body.sem-login nav.tabs,body.sem-login #reservaRoot{display:none}
 .urg{color:var(--bad);font-weight:700}
 @media (max-width:420px){.kpis{grid-template-columns:1fr 1fr}.kpis .kpi:last-child{grid-column:1/-1}.two{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:no-preference){.modal{animation:up .18s ease-out}@keyframes up{from{transform:translateY(16px);opacity:.6}to{transform:none;opacity:1}}}
+
+/* identidade Dani Cardoso */
+.dayhead h2{font-size:23px!important;font-weight:400!important;letter-spacing:-.01em!important}
+body{margin:0;background:var(--bg)}
+button,.btn,input,select,textarea,.client,.card,.appt,.due,.kpi,.empty,.banner,.avit,.avbox,.func,.aviso,.toast,.week button,.btn-sm,.formas div,.todos summary,.achou .line{border-radius:3px}
+input.sw{border-radius:14px}
+input:not([type=checkbox]):not([type=radio]),select,textarea{background:#fff;font-size:16px}
+.wrap{padding-top:0;max-width:744px}
+header.top{background:var(--accent);color:#fff;margin:0 calc(50% - 50vw) 18px;padding:calc(14px + env(safe-area-inset-top,0px)) max(16px,calc(50vw - 364px)) 14px;border:0}
+header.top::after{display:none}
+.mono{width:44px;height:34px}
+.brand .nm{font-size:24px;font-weight:400;background:none;color:#fff}
+.brand small,.today{color:#E3CBD2;letter-spacing:0;text-transform:none;font-size:12.5px}
+.vsite{background:none;border:0;border-bottom:1px solid #F0D0D0;border-radius:0;color:#fff;padding:3px 0;font-size:13px;letter-spacing:0;font-weight:500}
+.datebar .label{font-size:26px;font-weight:400;letter-spacing:-.01em}
+.modal{border-radius:6px 6px 0 0}
+.modal h3,.reserva h3{font-size:26px;font-weight:400;letter-spacing:-.01em;line-height:1.1}
+h2.sec{font:400 23px/1.15 var(--f-display);letter-spacing:-.01em;text-transform:none;color:var(--ink);margin:28px 0 12px}
+.kpi span,.pill{letter-spacing:0;text-transform:none}
+.empty{border-style:solid;background:#fff;padding:30px 20px}
+.empty b{font:400 21px/1.2 var(--f-display);margin-bottom:8px}
+nav.tabs button{border-radius:0}
+nav.tabs button[aria-current="page"]::before{content:"";position:absolute;top:-1px;left:22%;right:22%;height:2px;background:#A34D66}
+.login{background:var(--accent)}
+.lgbox{gap:14px}
+.lgmono{width:104px;height:80px;margin-bottom:10px}
+.lgpre{color:#E3CBD2;font:400 15px var(--f-body);letter-spacing:0}
+.lgnome{font-size:46px;line-height:1;background:none;color:#fff;margin-bottom:18px}
+.lgbox label.f,.lgbox .note,.lgbox .btn-ghost{color:#E3CBD2}
+.lgbox input{min-height:50px;border:0;color:var(--ink)}
+.lgbox .btn-primary{background:#F0D0D0;border-color:#F0D0D0;color:var(--accent);min-height:52px;font-size:16px}
+.login :focus-visible{outline-color:#F0D0D0}
 </style>
 </head>
 <body>
 
 <div class="wrap">
   <header class="top">
-    <div class="logo"><span class="mono" aria-hidden="true"><img src="simbolo.svg" alt=""><b id="mono" hidden></b></span><div class="brand" id="brand">Estúdio<small>Alongamento e esmaltação em gel</small></div></div>
+    <div class="logo"><span class="mono" aria-hidden="true"><img src="simbolo-claro.svg" alt=""><b id="mono" hidden></b></span><div class="brand" id="brand">Estúdio<small>Alongamento e esmaltação em gel</small></div></div>
     <div class="hdr-r"><div class="today" id="todayLbl"></div><a class="vsite" id="vsite" href="#" target="_blank" rel="noopener">Ver meu site ›</a></div>
   </header>
   <div id="banner"></div>
@@ -250,8 +282,8 @@ body.sem-login nav.tabs,body.sem-login #reservaRoot{display:none}
 <div id="modalRoot"></div>
 <div id="login" class="login" hidden>
   <form id="lgForm" class="lgbox" autocomplete="on">
-    <span class="mono lgmono" aria-hidden="true"><img src="simbolo.svg" alt=""><b id="lgMono" hidden></b></span>
-    <div class="lgpre">AGENDA</div>
+    <span class="mono lgmono" aria-hidden="true"><img src="simbolo-claro.svg" alt=""><b id="lgMono" hidden></b></span>
+    <div class="lgpre">Agenda</div>
     <h1 class="lgnome" id="lgNome"></h1>
     <div id="lgCid" hidden></div>
     <label class="f">E-mail<input id="lgEmail" type="email" autocomplete="username" inputmode="email" required></label>
@@ -294,12 +326,12 @@ const DEFAULT_CFG = {
   profissionais: [],
   servicos: [],
   msgs: {
-    confirmacao: "Oii {nome}, posso confirmar seu horário para {servico} {quando} às {hora}? 💗",
-    lembrete: "Oi, {nome}! Passando pra lembrar do seu horário amanhã, {data}, às {hora}, para {servico}. Te espero!",
-    cuidados: "Oi, {nome}! Obrigada pela visita. Seguem os cuidados com seu {servico}:\n{cuidados}\nQualquer dúvida, é só me chamar.",
-    retorno: "Oi, {nome}! Já está chegando a hora da manutenção do seu {servico}.\n{precos}\nQuer que eu reserve um horário pra você?",
-    proxima: "Oi, {nome}! Amei cuidar de você hoje 💛\nPra manter seu {servico} sempre lindo, {janela}\n{precos}\nQual dia e horário ficam melhor pra você? Já deixo reservado!",
-    proxima2: "Oi, {nome}! Passando pra ver se já dá pra reservar seu próximo horário de {servico}.\n{Janela}\n{precos}\nQual dia e horário ficam bons pra você?"
+    confirmacao: "Olá, {nome}! Tudo bem? Posso confirmar o seu horário para {servico} {quando}, às {hora}?",
+    lembrete: "Olá, {nome}! Passando para lembrar do seu horário amanhã, {data}, às {hora}: {servico}. Até lá!",
+    cuidados: "Olá, {nome}! Obrigada pela visita. Seguem os cuidados após o atendimento ({servico}):\n{cuidados}\nQualquer dúvida, estou à disposição.",
+    retorno: "Olá, {nome}! Está chegando o período da sua manutenção.\n{precos}\nGostaria de reservar um horário?",
+    proxima: "Olá, {nome}! Foi um prazer atender você hoje.\n{Janela}\n{precos}\nQual dia e horário ficam melhores para você?",
+    proxima2: "Olá, {nome}! Gostaria de reservar o seu próximo horário?\n{Janela}\n{precos}\nQual dia e horário ficam melhores para você?"
   }
 };
 const S = {
@@ -553,7 +585,7 @@ function calendarioMes(doProf){
     const d = addDays(ini, i); const ags = S.ags.filter(a => a.data === d && doProf(a) && a.status !== "cancelado").sort((x,y)=>x.hora.localeCompare(y.hora));
     const cls = ["cell", d.slice(0,7)!==mes?"fora":"", d===hoje?"hoje":"", d===S.dia?"sel":""].filter(Boolean).join(" ");
     const evs = ags.slice(0, ags.length > MAX ? MAX-1 : MAX).map(a => { const p = profById(a.profId) || {}; const c = cliById(a.clienteId);
-      return '<span class="ev'+(a.status==="concluido"?" ok":"")+(a.status==="confirmado"?" conf":"")+'" style="--c:'+esc(p.cor||"#5E4FB0")+'"><s>'+esc(a.hora)+'</s> '+esc(primeiroNome(c)||"Cliente")+'</span>'; }).join("");
+      return '<span class="ev'+(a.status==="concluido"?" ok":"")+(a.status==="confirmado"?" conf":"")+'" style="--c:'+esc(p.cor||"#35142B")+'"><s>'+esc(a.hora)+'</s> '+esc(primeiroNome(c)||"Cliente")+'</span>'; }).join("");
     const mais = ags.length > MAX ? '<span class="more">+'+(ags.length-MAX+1)+'</span>' : '';
     const bqs = bloqueios().filter(b => b.data === d && bloqDoFiltro(b, S.prof));
     const evBq = bqs.length ? '<span class="ev bloq">🔒 '+(bqs.some(b=>b.diaTodo) ? "fechado" : esc(bqs[0].de))+'</span>' : '';
@@ -567,11 +599,11 @@ function viewAgenda(v){
   const [y,mm] = S.dia.slice(0,7).split("-").map(Number);
   let html = '<div class="datebar"><button class="btn-sm" data-cm="-1" aria-label="Mês anterior">‹</button><div class="label">'+MES[mm-1]+' '+y+'</div><button class="btn-sm" data-cm="1" aria-label="Próximo mês">›</button></div>';
   html += painelConfirmar();
-  html += '<div class="busca-ag"><input id="buscaAg" type="search" autocomplete="off" placeholder="🔍 Buscar cliente por nome ou número"><div id="buscaAgRes" class="achou" style="margin-top:6px"></div></div>';
+  html += '<div class="busca-ag"><input id="buscaAg" type="search" autocomplete="off" placeholder="Buscar cliente por nome ou número"><div id="buscaAgRes" class="achou" style="margin-top:6px"></div></div>';
   html += profChips();
   html += calendarioMes(doProf);
   html += '<div class="dayhead"><h2>'+esc(fmtDia(S.dia))+'</h2>'+(S.dia!==today()?'<button class="btn-sm" data-dia="'+today()+'">Hoje</button>':'')+'</div>';
-  html += '<div class="row" style="margin-bottom:12px"><button class="btn-primary grow" data-new style="justify-content:center">+ Novo agendamento</button><button data-bloq>🔒 Fechar horário</button></div>';
+  html += '<div class="row" style="margin-bottom:12px"><button class="btn-primary grow" data-new style="justify-content:center">+ Novo agendamento</button><button data-bloq>Fechar horário</button></div>';
   if (!cfg().profissionais.length || !cfg().servicos.length){
     html += '<div class="banner">Antes do primeiro agendamento, cadastre as profissionais e os serviços (com preço) em <b>Ajustes</b>.</div>';
   }
@@ -661,7 +693,7 @@ const txtBloq = b => b.diaTodo ? "o dia todo" : "das "+b.de+" às "+b.ate;
 const quemBloq = b => bloqTodas(b) ? "Todas" : (profById(b.profId)?.nome || "");
 function bloqueioEm(data, ini, fim, profs){ return bloqueios().find(b => b.data === data && ini < bloqFim(b) && fim > bloqIni(b) && (bloqTodas(b) || profs.includes(b.profId))); }
 function cardBloq(b){
-  return '<article class="appt bloq" style="--c:#9C92A8"><div class="h">🔒<small>'+(b.diaTodo?"dia todo":esc(b.de))+'</small></div><div style="min-width:0"><div class="row"><span class="who grow">Fechado '+esc(txtBloq(b))+'</span></div><div class="what">'+esc(b.motivo||"Sem atendimento")+' · '+esc(quemBloq(b))+'</div><div class="acts"><button class="btn-sm btn-ghost" data-bdel="'+esc(b.id)+'">Abrir esse horário de novo</button></div></div></article>';
+  return '<article class="appt bloq" style="--c:#A08C97"><div class="h">🔒<small>'+(b.diaTodo?"dia todo":esc(b.de))+'</small></div><div style="min-width:0"><div class="row"><span class="who grow">Fechado '+esc(txtBloq(b))+'</span></div><div class="what">'+esc(b.motivo||"Sem atendimento")+' · '+esc(quemBloq(b))+'</div><div class="acts"><button class="btn-sm btn-ghost" data-bdel="'+esc(b.id)+'">Abrir esse horário de novo</button></div></div></article>';
 }
 function formBloq(){
   const ps = cfg().profissionais; const pidPadrao = S.prof !== "todas" ? S.prof : "todas";
@@ -957,7 +989,7 @@ function marcarEnvioProx(id, enviadas){ return run(()=>col("acompanhamentos").do
 function viewClientes(v){
   const q = S.busca.trim().toLowerCase();
   const lista = q ? achaClientes(q, 9999) : S.clientes.slice().sort((a,b)=>a.nome.localeCompare(b.nome));
-  let html = (S.revisao && S.revisao.length ? '<div class="banner" style="display:flex;gap:10px;align-items:center"><span class="grow">📱 <b>'+S.revisao.length+' contatos do seu iPhone</b> pra revisar. Marque quem é cliente e eles entram aqui.</span><button class="btn-primary" id="revAbre">Revisar</button></div>' : '') + '<div class="row search"><input class="grow" id="busca" type="search" placeholder="Buscar por nome ou telefone" value="'+esc(S.busca)+'"><button class="btn-primary" id="novaC">+ Cliente</button></div>';
+  let html = (S.revisao && S.revisao.length ? '<div class="banner" style="display:flex;gap:10px;align-items:center"><span class="grow">📱 <b>'+S.revisao.length+' contatos do seu iPhone</b> pra revisar. Marque quem é cliente e eles entram aqui.</span><button class="btn-primary" id="revAbre">Revisar</button></div>' : '') + '<div class="row search"><input class="grow" id="busca" type="search" placeholder="Nome ou telefone" value="'+esc(S.busca)+'"><button class="btn-primary" id="novaC">+ Cliente</button></div>';
   if (!S.clientes.length) html += '<div class="empty"><b>Nenhuma cliente cadastrada</b>Cadastre aqui ou direto ao marcar um horário na Agenda.</div>';
   else if (!lista.length) html += '<div class="empty"><b>Ninguém encontrado</b>Confira o nome ou cadastre uma cliente nova.</div>';
   else html += '<div class="list">'+lista.map(c => { const ags = S.ags.filter(a=>a.clienteId===c.id && a.status==="concluido").sort((a,b)=>b.data.localeCompare(a.data)); return '<button class="client" data-cli="'+esc(c.id)+'"><span class="av">'+esc(iniciais(c.nome))+'</span><span class="grow"><b>'+esc(c.nome)+'</b><br><span class="tag">'+(ags[0]? "Último atendimento "+fmtCurto(ags[0].data)+" · "+esc(ags[0].servicoNome||"") : "Ainda sem atendimento")+'</span></span><span class="tag">'+ags.length+'×</span></button>'; }).join("")+'</div>';
@@ -1325,7 +1357,7 @@ const SEC_PADRAO = {
   retorno:'Oii {nome}, seu último {servico} foi dia {data_atendimento} e, {manter}, o ideal é que você retorne {janela}. Vou te enviar o link pra você ver quais horários tenho disponíveis pra te atender: {link} 💗',
   cuidados:'Oi, {nome}! Foi um prazer te atender. 💗 Seguem os cuidados com seu {servico}: {cuidados}. Qualquer dúvida, é só me chamar.',
   conflito:'Oii {nome}, que pena! O horário de {hora} do {quando} acabou de ser reservado por outra cliente. 😕 Escolhe outro horário aqui, por favor: {link} 💗'};
-const VERSAO_APP = "26/12 · Dani"; /* aparece em Ajustes pra saber se o celular já pegou a versão nova */
+const VERSAO_APP = "26/12 · Dani 2"; /* aparece em Ajustes pra saber se o celular já pegou a versão nova */
 function secStatus(){ const u = S.sec?.ultimaRodada; if (!u) return '<span class="secst"><i style="background:var(--muted)"></i>Ainda sem notícia da secretária</span>';
   const min = Math.round((Date.now() - new Date(u).getTime())/60000); const hh = new Date(u).toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"});
   return min <= 12 ? '<span class="secst" style="color:var(--ok)"><i style="background:var(--ok)"></i>Funcionando · conferiu a agenda às '+hh+'</span>' : '<span class="secst" style="color:var(--bad)"><i style="background:var(--bad)"></i>Parada desde '+esc(fmtCurto(new Date(u).toISOString().slice(0,10)))+' às '+hh+' · avise o Claude</span>'; }
@@ -1457,7 +1489,7 @@ async function saveCfg(patch, msg){
     b.set(S.db.doc("publico/catalogo"), {servicos: novo.servicos.map(s => ({id:s.id, nome:s.nome, preco:s.preco ?? null, duracao:s.duracao ?? null}))});
     return b.commit(); }, msg);
 }
-const CORES = ["#5E4FB0","#9A5B6B","#5E7A55","#5B6E8F","#A0623A","#7A5C8E"];
+const CORES = ["#35142B","#9A5B6B","#5E7A55","#5B6E8F","#A0623A","#7A5C8E"];
 function formProf(p){
   const ed = !!p; p = p || {id:"p"+Date.now().toString(36), nome:"", area:"", cor: CORES[cfg().profissionais.length % CORES.length]};
   modal('<h3>'+(ed?"Editar profissional":"Nova profissional")+'</h3><form class="form" id="fP"><label class="f">Nome<input id="pN" value="'+esc(p.nome)+'" required></label><label class="f">Área<input id="pA" value="'+esc(p.area)+'" placeholder="ex.: Alongamento de unhas"></label><label class="f">Cor na agenda<div class="row">'+CORES.map(c=>'<label class="row" style="gap:4px"><input type="radio" name="pC" value="'+c+'"'+(c===p.cor?" checked":"")+' style="width:auto"><span class="sw" style="background:'+c+';width:18px;height:18px"></span></label>').join("")+'</div></label><div class="foot">'+(ed?'<button type="button" class="btn-danger" id="pDel">Remover</button>':'')+'<button type="button" id="pX">Voltar</button><button class="btn-primary">Salvar</button></div></form>', m => {
